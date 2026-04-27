@@ -1,0 +1,10 @@
+flask
+flask_sqlalchemy
+flask_cors
+pytest
+scikit-learn
+xgboost
+numpy
+pandas
+psycopg2
+gunicorn
